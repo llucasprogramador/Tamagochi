@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Tamagotchi Jacaré</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Added welcome modal that appears on page load -->
+    <div id="welcome-modal" class="modal welcome-modal" style="display: flex;">
+        <div class="modal-content welcome-content">
+            <h2>🐊 Bem-vindo ao Pântano! 🐊</h2>
+            <div class="welcome-text">
+                <p>Você acaba de encontrar um ovo de jacaré no pântano!</p>
+                <h3>📋 Instruções do Jogo:</h3>
+                <ul>
+                    <li>🍖 <strong>Alimentar:</strong> Mantenha seu jacaré bem alimentado</li>
+                    <li>🏊 <strong>Brincar:</strong> Brinque para manter a felicidade alta</li>
+                    <li>😴 <strong>Dormir:</strong> Deixe seu jacaré descansar para recuperar energia</li>
+                    <li>🧼 <strong>Limpar:</strong> Mantenha a higiene em dia</li>
+                    <li>🎮 <strong>Mini-Jogos:</strong> Jogue para ganhar bônus nos stats</li>
+                </ul>
+                <p><strong>Evolução:</strong> Ovo → Jacarezinho → Jacaré Adulto</p>
+                <p>Cuide bem do seu jacaré e veja ele crescer no pântano!</p>
+            </div>
+            <button id="start-game-btn" class="action-button">🚀 Começar Aventura</button>
+        </div>
+    </div>
+
+    <div class="tamagotchi-container">
+        <!-- Updated title to reflect alligator theme -->
+        <h1>Meu Tamagotchi Jacaré 🐊</h1>
+
+        <div class="tamagotchi-display">
+            <div id="pet-mood" class="pet-mood">
+                <img src="images/happy.png" alt="Mood" id="mood-image">
+            </div>
+            <div id="pet-image" class="pet-image">
+                <img src="images/egg.png" alt="Pet" id="pet-img">
+            </div>
+            <p id="pet-name" class="pet-name">Ovo</p>
+        </div>
+
+        <div class="status-panel">
+            <div class="status-item">
+                <span class="status-icon">🍖</span> Fome: <span id="status-hunger" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">😊</span> Felicidade: <span id="status-happiness" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">⚡</span> Energia: <span id="status-energy" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🧼</span> Higiene: <span id="status-cleanliness" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🎂</span> Idade: <span id="status-age" class="status-value">0 dias</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">❤️</span> Saúde: <span id="status-health" class="status-value">100%</span>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <!-- Updated feed icon to meat for alligator -->
+            <button id="action-feed" class="action-button">🍖 Alimentar</button>
+            <button id="action-play" class="action-button">🏊 Brincar</button>
+            <button id="action-sleep" class="action-button">😴 Dormir</button>
+            <button id="action-clean" class="action-button">🧼 Limpar</button>
+            <!-- Added mini-games button for alligator-themed games -->
+            <button id="action-minigames" class="action-button minigame-btn">🎮 Mini-Jogos</button>
+        </div>
+
+        <div class="game-controls">
+            <button id="save-game-btn" class="game-button secondary">💾 Salvar</button>
+            <button id="load-game-btn" class="game-button secondary">📁 Carregar</button>
+            <button id="reset-game-btn" class="game-button danger">🔄 Reiniciar</button>
+        </div>
+
+        <!-- Added mini-games modal for alligator-themed games -->
+        <div id="minigames-modal" class="modal">
+            <div class="modal-content minigames-content">
+                <h2>🎮 Mini-Jogos do Jacaré</h2>
+                <div id="minigames-list" class="minigames-list">
+                    <!-- Mini-games will be populated here -->
+                </div>
+                <button id="close-minigames-btn" class="action-button">Fechar</button>
+            </div>
+        </div>
+
+        <div id="game-modal" class="modal">
+            <div class="modal-content game-content">
+                <h2 id="game-title">Mini-Jogo</h2>
+                <div id="game-area" class="game-area">
+                    <!-- Game content will be populated here -->
+                </div>
+                <div id="game-score" class="game-score">Pontuação: 0</div>
+                <button id="close-game-btn" class="action-button">Sair do Jogo</button>
+            </div>
+        </div>
+
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
